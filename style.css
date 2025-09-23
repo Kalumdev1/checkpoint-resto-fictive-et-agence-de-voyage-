@@ -1,0 +1,229 @@
+/* ===============================
+   BASE & POLICES
+================================ */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #0D1B2A;
+  background-color: #f8f9fa;
+  margin: 0;
+}
+
+/* ===============================
+   HERO / ACCUEIL
+================================ */
+.hero {
+  background: url('Les\ cascades\ de\ Dindéfélo-Kédougou\ \(Sénégal\).jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #FFD966;
+  text-align: center;
+
+  padding: 120px ;
+}
+
+.hero h1 {
+  font-weight: 700;
+}
+
+.hero p {
+  margin-bottom: 30px;
+}
+
+.hero .btn-outline-primary {
+  color: #0D1B2A;
+  border-color: #FFD966;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero .btn-outline-primary:hover {
+  background-color: #FFD966;
+  color: #0D1B2A;
+}
+
+.hero .badge {
+  font-weight: 600;
+  background-color: #0D1B2A;
+  color: #FFD966;
+  margin: 5px;
+}
+
+/* ===============================
+   BOUTONS CONTINENTS ET CONTACT
+================================ */
+.continent-badge,
+.btn-gold {
+  background-color: #0D1B2A; 
+  color: #FFD966;
+  border: 2px solid #FFD966; 
+  font-weight: 600;
+  padding: 8px 15px;
+  transition: all 0.3s ease;
+}
+
+.continent-badge:hover,
+.btn-gold:hover {
+  background-color: #FFD966; 
+  color: #0D1B2A; 
+  text-decoration: none;
+}
+
+/* ===============================
+   CARDS
+================================ */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  color: #0D1B2A;
+  font-weight: 600;
+}
+
+.card-text {
+  color: #555;
+  flex-grow: 1;
+}
+
+.card .btn-outline-primary {
+  background-color: transparent;
+  color: #0D1B2A;
+  border: 2px solid #FFD966;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.card .btn-outline-primary:hover {
+  background-color: #FFD966;
+  color: #0D1B2A;
+}
+
+/* Alignement des cards */
+.row.row-cols-1.row-cols-md-3.g-4 > .col {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.row.row-cols-1.row-cols-md-3.g-4 > .col > .card {
+  flex: 1;
+}
+
+/* ===============================
+   TITRES & SOUS-TITRES
+================================ */
+.section-title {
+  color: #0D1B2A;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+h4 {
+  color: #FFD966;
+  margin-bottom: 1rem;
+}
+
+/* ===============================
+   TÉMOIGNAGES – CARDS AVEC OMBRE ET HOVER
+================================ */
+#temoignages .col-md-6.col-lg-4 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+#temoignages .p-4 {
+  width: 100%;
+  max-width: 360px;           /* Taille uniforme pour toutes les cartes */
+  padding: 30px 20px;
+  border-radius: 15px;
+  background-color: #0D1B2A;
+  color: #FFD966;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; /* Transition douce */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);           /* Ombre légère par défaut */
+}
+
+#temoignages .p-4:hover {
+  transform: translateY(-10px) scale(1.03); /* Légère élévation + zoom */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35); /* Ombre plus prononcée */
+}
+
+#temoignages .avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #FFD966;
+  display: block;
+  margin-bottom: 15px;
+}
+
+#temoignages .p-4 p {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+#temoignages .p-4 .text-warning {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background-color: #0D1B2A;
+  color: #FFD966;
+  padding: 40px 0;
+  text-align: center;
+}
+
+footer a {
+  color: #FFD966;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+}
